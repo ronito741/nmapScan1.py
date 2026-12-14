@@ -1,0 +1,7 @@
+DeepPyMap/
+├── .github/workflows/build-and-release.yml   # Automated unit tests & Windows .exe build pipeline
+├── tests/test_nmapScan1.py                   # Headless unittest suite (parsers, raw packets, GUI tabs)
+├── nmapScan1.py                              # Main Python/Tkinter scanner application
+├── .gitignore
+├── LICENSE
+└── README.md
